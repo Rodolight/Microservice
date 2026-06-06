@@ -1,0 +1,159 @@
+
+using System.IdentityModel.Tokens.Jwt;
+using Duende.IdentityModel;
+using Mango.web.Models.Dto;
+using Mango.Web.Models.Dto;
+using Mango.Web.Service.IService;
+using Mango.Web.Utility;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using Newtonsoft.Json;
+
+namespace Mango.Web.Controllers
+{
+    public class CartController (ICartService cartService, IOrderService  orderService): Controller
+    {
+        private readonly ICartService _cartService = cartService;
+        private readonly IOrderService _orderService = orderService;
+
+
+        // GET: CartController
+        [Authorize]
+        public async Task<IActionResult> CartIndex()
+        {
+            return View(await LoadCartDtoBaseOnLoggedInUser());
+        }
+
+        
+        public async Task<IActionResult> Confirmation( int orderId)
+        {
+             ResponseDto? response =  await _orderService.ValidateStripeSession(orderId);
+             if (response != null && response.IsSuccess)
+             {
+                OrderHeaderDto orderHeader = JsonConvert.DeserializeObject<OrderHeaderDto>(Convert.ToString(response.Result)!)!;
+                if(orderHeader.OrderStatus == SD.Status_Approved)
+                {
+                  return View(orderId);
+                }      
+              
+             }  
+            
+             // redirect to some error page based on payment status
+              return View();
+            
+   
+        }
+
+        [Authorize]
+        public async Task<IActionResult> Checkout()
+        {
+            return View(await LoadCartDtoBaseOnLoggedInUser());
+        }
+
+       [HttpPost]
+       [ActionName("Checkout")]
+        public async Task<IActionResult> Checkout(CartDto cartDto)
+        {
+            CartDto cart = await LoadCartDtoBaseOnLoggedInUser();
+        
+                cart.CartHeader!.Phone = cartDto.CartHeader!.Phone;
+                
+                cart.CartHeader!.Email = cartDto.CartHeader!.Email;
+                
+                cart.CartHeader!.Name = cartDto.CartHeader!.Name;
+            
+            var response = await _orderService.CreateOrderAsync(cart);     
+            OrderHeaderDto orderHeaderDto = JsonConvert.DeserializeObject<OrderHeaderDto>(Convert.ToString(response!.Result)!)!;
+
+            if (response != null && response.IsSuccess)
+            {
+                // get stripe session and redirect to stripe to place order
+
+                var domain = Request.Scheme + "://" + Request.Host.Value + "/";
+                StripeRequestDto stripeRequestDto = new()
+                {
+                    ApprovedUrl = domain + "cart/Confirmation?orderId="+ orderHeaderDto.OrderHeaderId,
+                    CancelUrl =  domain + "cart/checkout",
+                    OrderHeader = orderHeaderDto
+                };
+
+                var stripeResponse = await _orderService.CreateStripeSession(stripeRequestDto);
+                StripeRequestDto stripeResponseResult = JsonConvert.DeserializeObject<StripeRequestDto>(Convert.ToString(stripeResponse!.Result)!)!;
+                
+                Response.Headers.Append("Location", stripeResponseResult.StripeSessionUrl);
+                return new StatusCodeResult(303);
+
+            }
+            return View();
+        }
+
+        public async Task<IActionResult> Remove(int cartDetailsId)
+        {
+            var userId = User.Claims.Where(u => u.Type == JwtRegisteredClaimNames.Sub)?.FirstOrDefault()?.Value;
+            ResponseDto response =  await _cartService.RemoveFromCartAsync(cartDetailsId);
+            if (response != null && response.IsSuccess)
+            {
+                TempData["success"] = "Cart updated successfully";
+               return RedirectToAction(nameof(CartIndex));
+            } 
+            return View();
+        }
+
+
+         [HttpPost]
+        public async Task<IActionResult> ApplyCoupon(CartDto cartDto )
+        {
+          
+            ResponseDto response =  await _cartService.ApplyCartAsync(cartDto);
+            if (response != null && response.IsSuccess)
+            {
+                TempData["success"] = "Cart updated successfully";
+               return RedirectToAction(nameof(CartIndex));
+            } 
+            return View();
+        }
+
+
+         [HttpPost]
+         public async Task<IActionResult> RemoveCoupon(CartDto cartDto )
+        {
+            cartDto.CartHeader!.CouponCode = "";
+            ResponseDto response =  await _cartService.ApplyCartAsync(cartDto);
+            if (response != null && response.IsSuccess)
+            {
+                TempData["success"] = "Cart updated successfully";
+               return RedirectToAction(nameof(CartIndex));
+            } 
+            return View();
+        }
+
+         [HttpPost]
+        public async Task<IActionResult> EmailCart(CartDto cartDto )
+        {
+            CartDto cart = await LoadCartDtoBaseOnLoggedInUser();
+            cart.CartHeader!.Email = User.Claims.Where(u => u.Type == JwtRegisteredClaimNames.Email)?.FirstOrDefault()?.Value;
+          
+            ResponseDto response =  await _cartService.EmailCart(cart);
+            if (response != null && response.IsSuccess)
+            {
+                TempData["success"] = "Email will be processced and sent shortly.";
+               return RedirectToAction(nameof(CartIndex));
+            } 
+            return View();
+        }
+
+
+        private async Task<CartDto> LoadCartDtoBaseOnLoggedInUser()
+        {
+            var userId = User.Claims.Where(u => u.Type == JwtClaimTypes.Subject)?.FirstOrDefault()?.Value;
+            ResponseDto response =  await _cartService.GetCartByUsedrIdAsync(userId!);
+            if (response != null && response.IsSuccess)
+            {
+                CartDto? cartDto = JsonConvert.DeserializeObject<CartDto>(Convert.ToString(response.Result)!);
+                return cartDto!;
+            } 
+            return new();
+        }
+
+    }
+}

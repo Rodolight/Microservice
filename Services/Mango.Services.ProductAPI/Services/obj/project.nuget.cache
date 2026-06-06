@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Wmp9c24PFCQ=",
+  "success": true,
+  "projectFilePath": "/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ProductAPI/Services/Mango.Services.EmailAPI.csproj",
+  "expectedPackageFiles": [
+    "/Users/arieshome/.nuget/packages/microsoft.aspnetcore.openapi/9.0.11/microsoft.aspnetcore.openapi.9.0.11.nupkg.sha512",
+    "/Users/arieshome/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

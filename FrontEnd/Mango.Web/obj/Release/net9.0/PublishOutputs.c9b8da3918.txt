@@ -1,0 +1,16 @@
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/Mango.Web
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/appsettings.Development.json
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/appsettings.json
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/appsettings.Production.json
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/Mango.Web.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/Mango.Web.deps.json
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/Mango.Web.runtimeconfig.json
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/Mango.Web.pdb
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/Duende.IdentityModel.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/Microsoft.Bcl.Memory.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/Microsoft.IdentityModel.Abstractions.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/Microsoft.IdentityModel.Logging.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/Microsoft.IdentityModel.Tokens.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/Newtonsoft.Json.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/FrontEnd/Mango.Web/bin/Release/net9.0/publish/System.IdentityModel.Tokens.Jwt.dll

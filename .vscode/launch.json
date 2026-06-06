@@ -1,0 +1,207 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+      "name": ".NET Core Launch (Frontend)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "buildfrontend",
+      "program": "${workspaceFolder}/Frontend/Mango.Web/bin/Debug/net9.0/Mango.Web.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Frontend/Mango.Web",
+      "stopAtEntry": false,
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+      },
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "sourceFileMap": {
+        "/Views": "${workspaceFolder}/Views"
+      }
+    },
+    {
+      "name": ".NET Core Launch (ShoppingCart)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "buildshoppingcart",
+      "program": "${workspaceFolder}/Services/Mango.Services.ShoppingCartAPI/bin/Debug/net9.0/Mango.Services.ShoppingCartAPI.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Services/Mango.Services.ShoppingCartAPI",
+      "stopAtEntry": false,
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+      },
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "sourceFileMap": {
+        "/Views": "${workspaceFolder}/Views"
+      }
+    },
+    {
+      "name": ".NET Core Launch (Product)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "buildProduct",
+      "program": "${workspaceFolder}/Services/Mango.Services.ProductAPI/bin/Debug/net9.0/Mango.Services.ProductAPI.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Services/Mango.Services.ProductAPI",
+      "stopAtEntry": false,
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+      },
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "sourceFileMap": {
+        "/Views": "${workspaceFolder}/Views"
+      }
+    },
+    {
+      "name": ".NET Core Launch (Coupon)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "buildCoupon",
+      "program": "${workspaceFolder}/Services/Mango.Services.CouponAPI/bin/Debug/net9.0/Mango.Services.CouponAPI.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Services/Mango.Services.CouponAPI",
+      "stopAtEntry": false,
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+      },
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "sourceFileMap": {
+        "/Views": "${workspaceFolder}/Views"
+      }
+    },
+    {
+      "name": ".NET Core Launch (Auth)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "buildAuth",
+      "program": "${workspaceFolder}/Services/Mango.Services.AuthAPI/bin/Debug/net9.0/Mango.Services.AuthAPI.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Services/Mango.Services.AuthAPI",
+      "stopAtEntry": false,
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+      },
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "sourceFileMap": {
+        "/Views": "${workspaceFolder}/Views"
+      }
+    },
+    {
+      "name": ".NET Core Launch (Email)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "buildMessaging",
+      "program": "${workspaceFolder}/Services/Mango.Services.EmailAPI/bin/Debug/net9.0/Mango.Services.EmailAPI.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Services/Mango.Services.EmailAPI",
+      "stopAtEntry": false,
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+      },
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "sourceFileMap": {
+        "/Views": "${workspaceFolder}/Views"
+      }
+    },
+     {
+      "name": ".NET Core Launch (Order)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "buildOrder",
+      "program": "${workspaceFolder}/Services/Mango.Services.OrderAPI/bin/Debug/net9.0/Mango.Services.OrderAPI.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Services/Mango.Services.OrderAPI",
+      "stopAtEntry": false,
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+      },
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "sourceFileMap": {
+        "/Views": "${workspaceFolder}/Views"
+      }
+    },
+    {
+      "name": ".NET Core Launch (Reward)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "buildReward",
+      "program": "${workspaceFolder}/Services/Mango.Services.RewardAPI/bin/Debug/net9.0/Mango.Services.RewardAPI.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Services/Mango.Services.RewardAPI",
+      "stopAtEntry": false,
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+      },
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "sourceFileMap": {
+        "/Views": "${workspaceFolder}/Views"
+      }
+    },
+
+    {
+      "name": ".NET Core Launch (Gateway)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "buildReward",
+      "program": "${workspaceFolder}/Gateway/Mango.GatewaySolution/bin/Debug/net9.0/Mango.GatewaySolution.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Gateway/Mango.GatewaySolution",
+      "stopAtEntry": false,
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+      },
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "sourceFileMap": {
+        "/Views": "${workspaceFolder}/Views"
+      }
+    }
+
+    ],
+    
+    "compounds": [
+        {
+            "name": "All Projects",
+            "configurations": [
+              ".NET Core Launch (ShoppingCart)", 
+              ".NET Core Launch (Product)", 
+              ".NET Core Launch (Frontend)",
+              ".NET Core Launch (Auth)",
+              ".NET Core Launch (Coupon)",
+              ".NET Core Launch (Email)",
+              ".NET Core Launch (Order)",
+              ".NET Core Launch (Reward)" //,
+            //  ".NET Core Launch (Gateway)"
+            ]
+        }
+    ]
+}

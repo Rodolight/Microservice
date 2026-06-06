@@ -1,0 +1,271 @@
+{
+  "Routes": [
+    {
+      "UpstreamHttpMethod": [ "Get" ],
+      "UpstreamPathTemplate": "/api/product",
+
+      "DownstreamPathTemplate": "/api/product",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        { "Host": "localhost", "Port":7000 }
+      ]
+    },
+    {
+      "UpstreamHttpMethod": [ "Get","DELETE" ],
+      "UpstreamPathTemplate": "/api/product/{id}",
+      "AuthenticationOptions": {
+       "AuthenticationProviderKey": "Bearer"
+      },
+
+      "DownstreamPathTemplate": "/api/product/{id}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        { "Host": "localhost", "Port":7000 }
+      ]
+    },
+    {
+      "UpstreamHttpMethod": [ "POST", "PUT" ],
+      "UpstreamPathTemplate": "/api/product",
+      "AuthenticationOptions": {
+       "AuthenticationProviderKey": "Bearer"
+      },
+
+      "DownstreamPathTemplate": "/api/product",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        { "Host": "localhost", "Port":7000 }
+      ]
+    },
+
+     "Coupon API",
+
+     {
+      "UpstreamHttpMethod": [ "Get" ],
+      "UpstreamPathTemplate": "/api/couponapi",
+
+      "DownstreamPathTemplate": "/api/couponapi",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        { "Host": "localhost", "Port":7001 }
+      ]
+    },
+        {
+      "UpstreamHttpMethod": [ "Get" ],
+      "UpstreamPathTemplate": "/api/couponapi/GetByCode/{code}",
+      "AuthenticationOptions": {
+       "AuthenticationProviderKey": "Bearer"
+      },
+
+      "DownstreamPathTemplate": "/api/couponapi/GetByCode/{code}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        { "Host": "localhost", "Port":7001 }
+      ]
+    },
+    {
+      "UpstreamHttpMethod": [ "Get","DELETE" ],
+      "UpstreamPathTemplate": "/api/couponapi/{id}",
+      "AuthenticationOptions": {
+       "AuthenticationProviderKey": "Bearer"
+      },
+
+      "DownstreamPathTemplate": "/api/couponapi/{id}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        { "Host": "localhost", "Port":7001 }
+      ]
+    },
+    {
+      "UpstreamHttpMethod": [ "POST", "PUT" ],
+      "UpstreamPathTemplate": "/api/couponapi",
+      "AuthenticationOptions": {
+       "AuthenticationProviderKey": "Bearer"
+      },
+
+      "DownstreamPathTemplate": "/api/couponapi",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        { "Host": "localhost", "Port":7001 }
+      ]
+    },
+
+     "ShoppingCart API",
+    
+       {
+          "UpstreamHttpMethod": [ "Get" ],
+          "UpstreamPathTemplate": "/api/cart/GetCart/{userId}",
+          "AuthenticationOptions": {
+          "AuthenticationProviderKey": "Bearer"
+          },
+
+          "DownstreamPathTemplate": "/api/cart/GetCart/{userId}",
+          "DownstreamScheme": "https",
+          "DownstreamHostAndPorts": [
+            { "Host": "localhost", "Port":7003 }
+          ]
+      },
+      {
+        "UpstreamHttpMethod": [ "Post" ],
+        "UpstreamPathTemplate": "/api/cart/ApplyCoupon",
+        "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+        },
+
+        "DownstreamPathTemplate": "/api/cart/ApplyCoupon",
+        "DownstreamScheme": "https",
+        "DownstreamHostAndPorts": [
+          { "Host": "localhost", "Port":7003 }
+        ]
+      },
+      {
+        "UpstreamHttpMethod": [ "Post" ],
+        "UpstreamPathTemplate": "/api/cart/RemoveCoupon",
+        "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+        },
+
+        "DownstreamPathTemplate": "/api/cart/RemoveCoupon",
+        "DownstreamScheme": "https",
+        "DownstreamHostAndPorts": [
+          { "Host": "localhost", "Port":7003 }
+        ]
+      },
+      {
+        "UpstreamHttpMethod": [ "Post" ],
+        "UpstreamPathTemplate": "/api/cart/CartUpsert",
+        "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+        },
+
+        "DownstreamPathTemplate": "/api/cart/CartUpsert",
+        "DownstreamScheme": "https",
+        "DownstreamHostAndPorts": [
+          { "Host": "localhost", "Port":7003 }
+        ]
+      },
+      {
+        "UpstreamHttpMethod": [ "Post" ],
+        "UpstreamPathTemplate": "/api/cart/RemoveCart",
+        "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+        },
+
+        "DownstreamPathTemplate": "/api/cart/RemoveCart",
+        "DownstreamScheme": "https",
+        "DownstreamHostAndPorts": [
+          { "Host": "localhost", "Port":7003 }
+        ]
+      },
+      {
+        "UpstreamHttpMethod": [ "Post" ],
+        "UpstreamPathTemplate": "/api/cart/EmailCartRequest",
+        "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+        },
+
+        "DownstreamPathTemplate": "/api/cart/EmailCartRequest",
+        "DownstreamScheme": "https",
+        "DownstreamHostAndPorts": [
+          { "Host": "localhost", "Port":7003 }
+        ]
+      },
+
+       "Order API",
+    
+       {
+          "UpstreamHttpMethod": [ "Get" ],
+          "UpstreamPathTemplate": "/api/order/GetOrders/{id}",
+          "AuthenticationOptions": {
+          "AuthenticationProviderKey": "Bearer"
+          },
+
+          "DownstreamPathTemplate": "/api/order/GetOrders?userId={id}",
+          "DownstreamScheme": "https",
+          "DownstreamHostAndPorts": [
+            { "Host": "localhost", "Port":7004 }
+          ]
+      },
+        {
+          "UpstreamHttpMethod": [ "Get" ],
+          "UpstreamPathTemplate": "/api/order/GetOrder/{id}",
+          "AuthenticationOptions": {
+          "AuthenticationProviderKey": "Bearer"
+          },
+
+          "DownstreamPathTemplate": "/api/order/GetOrder/{id}",
+          "DownstreamScheme": "https",
+          "DownstreamHostAndPorts": [
+            { "Host": "localhost", "Port":7004 }
+          ]
+      },
+        {
+          "UpstreamHttpMethod": [ "Get" ],
+          "UpstreamPathTemplate": "/api/order/GetOrders/",
+          "AuthenticationOptions": {
+          "AuthenticationProviderKey": "Bearer"
+          },
+
+          "DownstreamPathTemplate": "/api/order/GetOrders?userId=''",
+          "DownstreamScheme": "https",
+          "DownstreamHostAndPorts": [
+            { "Host": "localhost", "Port":7004 }
+          ]
+      },
+      {
+        "UpstreamHttpMethod": [ "Post" ],
+        "UpstreamPathTemplate": "/api/order/CreateOrder",
+        "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+        },
+
+        "DownstreamPathTemplate": "/api/order/CreateOrder",
+        "DownstreamScheme": "https",
+        "DownstreamHostAndPorts": [
+          { "Host": "localhost", "Port":7004 }
+        ]
+      },
+      {
+        "UpstreamHttpMethod": [ "Post" ],
+        "UpstreamPathTemplate": "/api/order/CreateStripeSession",
+        "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+        },
+
+        "DownstreamPathTemplate": "/api/order/CreateStripeSession",
+        "DownstreamScheme": "https",
+        "DownstreamHostAndPorts": [
+          { "Host": "localhost", "Port":7004 }
+        ]
+      },
+      {
+        "UpstreamHttpMethod": [ "Post" ],
+        "UpstreamPathTemplate": "/api/order/ValidateStripeSession",
+        "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+        },
+
+        "DownstreamPathTemplate": "/api/order/ValidateStripeSession",
+        "DownstreamScheme": "https",
+        "DownstreamHostAndPorts": [
+          { "Host": "localhost", "Port":7004 }
+        ]
+      },
+      {
+        "UpstreamHttpMethod": [ "Post" ],
+        "UpstreamPathTemplate": "/api/order/UpdateOrderStatus/{orderId}",
+        "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer"
+        },
+
+        "DownstreamPathTemplate": "/api/order/UpdateOrderStatus/{orderId}",
+        "DownstreamScheme": "https",
+        "DownstreamHostAndPorts": [
+          { "Host": "localhost", "Port":7004 }
+        ]
+      }
+  ],
+
+  "GlobalConfiguration": {
+    "BaseUrl": "https://localhost:7777"
+  }
+}

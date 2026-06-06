@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/9e913e26-0957-45f2-8b96-df80952cf6db/resourceGroups/appsvc_windows_centralus/providers/Microsoft.Web/sites/MangoServicesAuthAPI",
+  
+}

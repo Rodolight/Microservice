@@ -1,0 +1,12 @@
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Integration/Mango.MessageBus/bin/Debug/net9.0/Mango.MessageBus.deps.json
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Integration/Mango.MessageBus/bin/Debug/net9.0/Mango.MessageBus.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Integration/Mango.MessageBus/bin/Debug/net9.0/Mango.MessageBus.pdb
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Integration/Mango.MessageBus/obj/Debug/net9.0/Mango.MessageBus.csproj.AssemblyReference.cache
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Integration/Mango.MessageBus/obj/Debug/net9.0/Mango.MessageBus.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Integration/Mango.MessageBus/obj/Debug/net9.0/Mango.MessageBus.AssemblyInfoInputs.cache
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Integration/Mango.MessageBus/obj/Debug/net9.0/Mango.MessageBus.AssemblyInfo.cs
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Integration/Mango.MessageBus/obj/Debug/net9.0/Mango.MessageBus.csproj.CoreCompileInputs.cache
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Integration/Mango.MessageBus/obj/Debug/net9.0/Mango.MessageBus.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Integration/Mango.MessageBus/obj/Debug/net9.0/refint/Mango.MessageBus.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Integration/Mango.MessageBus/obj/Debug/net9.0/Mango.MessageBus.pdb
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Integration/Mango.MessageBus/obj/Debug/net9.0/ref/Mango.MessageBus.dll
