@@ -3,6 +3,7 @@ using Mango.MessageBus;
 using Mango.Services.OrderAPI.Data;
 using Mango.Services.OrderAPI.Models;
 using Mango.Services.OrderAPI.Models.Dto;
+using Mango.Services.OrderAPI.RabbitMQSender;
 using Mango.Services.OrderAPI.Services.IServices;
 using Mango.Services.OrderAPI.Utility;
 using Microsoft.AspNetCore.Authorization;
@@ -166,7 +167,7 @@ namespace Mango.Services.OrderAPI.Controllers
         {
             try
             {
-                   OrderHeader orderHeader = _db.OrderHeaders.First( o => o.OrderHeaderId == orderHeaderId);
+                OrderHeader orderHeader = _db.OrderHeaders.First(o => o.OrderHeaderId == orderHeaderId);
 
                     var service = new SessionService();
                     Session session = service.Get(orderHeader.StripeSessionId);
@@ -225,7 +226,7 @@ namespace Mango.Services.OrderAPI.Controllers
                         Refund refund = service.Create(options);
                     }
                     orderHeader.OrderStatus = newStatus;
-                    _db.SaveChanges();
+                    await _db.SaveChangesAsync();
                 }
             }
             catch (Exception ex)

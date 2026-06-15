@@ -169,3 +169,4 @@
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.OrderAPI/obj/Debug/net9.0/Mango.Services.OrderAPI.genruntimeconfig.cache
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.OrderAPI/obj/Debug/net9.0/ref/Mango.Services.OrderAPI.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.OrderAPI/bin/Debug/net9.0/appsettings.Production.json
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.OrderAPI/bin/Debug/net9.0/RabbitMQ.Client.dll

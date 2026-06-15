@@ -138,8 +138,13 @@ namespace Mango.Web.Controllers
             {
                 TempData["success"] = "Email will be processced and sent shortly.";
                return RedirectToAction(nameof(CartIndex));
+            }
+            else
+            {
+                 TempData["Error"] = "Error!!. Email no has been sent.";
+               return RedirectToAction(nameof(CartIndex));
             } 
-            return View();
+            
         }
 
 

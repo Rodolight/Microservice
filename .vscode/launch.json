@@ -199,8 +199,8 @@
               ".NET Core Launch (Coupon)",
               ".NET Core Launch (Email)",
               ".NET Core Launch (Order)",
-              ".NET Core Launch (Reward)" //,
-            //  ".NET Core Launch (Gateway)"
+              ".NET Core Launch (Reward)",
+              ".NET Core Launch (Gateway)"
             ]
         }
     ]

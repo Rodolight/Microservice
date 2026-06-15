@@ -71,7 +71,9 @@ public class AzureServiceBusConsumer : IAzureServiceBusConsumer
     private async Task<Task> ErrorHandler(ProcessErrorEventArgs args)
     {
         Console.WriteLine(args.Exception.ToString());
+      
         return Task.CompletedTask;
+        
     }
 
     private async Task OnEmailCartRequestReceived(ProcessMessageEventArgs args)

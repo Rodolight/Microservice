@@ -4,6 +4,7 @@ using Mango.MessageBus;
 using Mango.Services.OrderAPI;
 using Mango.Services.OrderAPI.Data;
 using Mango.Services.OrderAPI.Extensions;
+using Mango.Services.OrderAPI.RabbitMQSender;
 using Mango.Services.OrderAPI.Services;
 using Mango.Services.OrderAPI.Services.IServices;
 using Mango.Services.OrderAPI.Utility;

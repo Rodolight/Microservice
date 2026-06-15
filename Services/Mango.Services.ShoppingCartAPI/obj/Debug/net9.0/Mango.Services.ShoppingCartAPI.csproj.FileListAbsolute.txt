@@ -1,5 +1,6 @@
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Debug/net9.0/appsettings.Development.json
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Debug/net9.0/appsettings.json
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Debug/net9.0/appsettings.Production.json
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Debug/net9.0/Mango.Services.ShoppingCartAPI.staticwebassets.endpoints.json
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Debug/net9.0/Mango.Services.ShoppingCartAPI
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Debug/net9.0/Mango.Services.ShoppingCartAPI.deps.json
@@ -56,6 +57,7 @@
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Debug/net9.0/Microsoft.Win32.SystemEvents.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Debug/net9.0/Mono.TextTemplating.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Debug/net9.0/Newtonsoft.Json.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Debug/net9.0/RabbitMQ.Client.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
@@ -176,4 +178,3 @@
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/obj/Debug/net9.0/Mango.Services.ShoppingCartAPI.pdb
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/obj/Debug/net9.0/Mango.Services.ShoppingCartAPI.genruntimeconfig.cache
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/obj/Debug/net9.0/ref/Mango.Services.ShoppingCartAPI.dll
-/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Debug/net9.0/appsettings.Production.json

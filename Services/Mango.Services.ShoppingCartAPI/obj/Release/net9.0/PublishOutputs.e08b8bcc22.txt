@@ -44,6 +44,7 @@
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Release/net9.0/publish/Microsoft.SqlServer.Server.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Release/net9.0/publish/Microsoft.Win32.SystemEvents.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Release/net9.0/publish/Newtonsoft.Json.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Release/net9.0/publish/RabbitMQ.Client.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Release/net9.0/publish/Swashbuckle.AspNetCore.Swagger.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Release/net9.0/publish/Swashbuckle.AspNetCore.SwaggerGen.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Release/net9.0/publish/Swashbuckle.AspNetCore.SwaggerUI.dll

@@ -1,5 +1,6 @@
 using Mango.MessageBus;
 using Mango.Services.AuthAPI.Models.Dto;
+using Mango.Services.AuthAPI.RabbitMQSender;
 using Mango.Services.AuthAPI.Services.IServices;
 using Microsoft.AspNetCore.Mvc;
 

@@ -174,3 +174,4 @@
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.RewardAPI/obj/Release/net9.0/Mango.Services.RewardAPI.pdb
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.RewardAPI/obj/Release/net9.0/Mango.Services.RewardAPI.genruntimeconfig.cache
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.RewardAPI/obj/Release/net9.0/ref/Mango.Services.RewardAPI.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.RewardAPI/bin/Release/net9.0/RabbitMQ.Client.dll

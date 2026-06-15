@@ -177,3 +177,4 @@
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/obj/Release/net9.0/Mango.Services.ShoppingCartAPI.pdb
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/obj/Release/net9.0/Mango.Services.ShoppingCartAPI.genruntimeconfig.cache
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/obj/Release/net9.0/ref/Mango.Services.ShoppingCartAPI.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.ShoppingCartAPI/bin/Release/net9.0/RabbitMQ.Client.dll

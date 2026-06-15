@@ -182,3 +182,4 @@
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.AuthAPI/obj/Release/net9.0/Mango.Services.AuthAPI.pdb
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.AuthAPI/obj/Release/net9.0/Mango.Services.AuthAPI.genruntimeconfig.cache
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.AuthAPI/obj/Release/net9.0/ref/Mango.Services.AuthAPI.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.AuthAPI/bin/Release/net9.0/RabbitMQ.Client.dll

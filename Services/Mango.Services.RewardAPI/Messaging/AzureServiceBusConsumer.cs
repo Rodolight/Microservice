@@ -1,7 +1,9 @@
-﻿using System.Text;
+﻿using System.Runtime.CompilerServices;
+using System.Text;
 using Azure.Messaging.ServiceBus;
 using Mango.Services.RewardAPI.Message;
 using Mango.Services.RewardAPI.Services;
+using Microsoft.VisualBasic;
 using Newtonsoft.Json;
 
 namespace Mango.Services.RewardAPI.Messaging;
@@ -47,10 +49,20 @@ public class AzureServiceBusConsumer : IAzureServiceBusConsumer
     }
 
 
-    private async Task<Task> ErrorHandler(ProcessErrorEventArgs args)
+    private async Task <Task> ErrorHandler(ProcessErrorEventArgs args)
     {
-        Console.WriteLine(args.Exception.ToString());
-        return Task.CompletedTask;
+        try
+        {
+            Console.WriteLine(args.Exception.ToString());
+           return Task.CompletedTask;
+        }
+        catch (System.Exception)
+        {
+            
+            throw;
+        }
+        
+       
     }
 
     private async Task OnNewOrderRewardRequestReceived(ProcessMessageEventArgs args)

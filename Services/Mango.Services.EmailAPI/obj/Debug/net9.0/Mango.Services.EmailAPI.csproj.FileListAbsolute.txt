@@ -56,6 +56,7 @@
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.EmailAPI/bin/Debug/net9.0/Microsoft.Win32.SystemEvents.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.EmailAPI/bin/Debug/net9.0/Mono.TextTemplating.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.EmailAPI/bin/Debug/net9.0/Newtonsoft.Json.dll
+/Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.EmailAPI/bin/Debug/net9.0/RabbitMQ.Client.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.EmailAPI/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.EmailAPI/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
 /Users/arieshome/Desktop/Desktop-iCloud-Rodolfo/Projects/Net_Core_9/Microservice/Services/Mango.Services.EmailAPI/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll

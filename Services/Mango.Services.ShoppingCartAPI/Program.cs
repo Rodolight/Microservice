@@ -9,6 +9,7 @@ using Mango.Services.ShoppingCartAPI.Services;
 using Mango.Services.ShoppingCartAPI.Utility;
 using Mango.MessageBus;
 using Mango.Services.ShoppingCartAPI.Extensions;
+using Mango.Services.ShoppingCartAPI.RabbitMQSender;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -25,6 +26,7 @@ builder.Services.AddHttpContextAccessor();
 builder.Services.AddScoped<IProductService, ProductService>();
 builder.Services.AddScoped<ICouponService, CouponService>();
 builder.Services.AddScoped<IMessageBus, MessageBus>();
+//builder.Services.AddScoped<IRabbitMQCartMessageSender, RabbitMQCartMessageSender>();
 
 // override header, adding token to coupon request
 builder.Services.AddScoped<BackendApiAuthenticationHttpClientHandler>();

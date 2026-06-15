@@ -15,6 +15,12 @@ builder.Services.AddDbContext<AppDbContext>( option =>
 
 var optionBuilder = new DbContextOptionsBuilder<AppDbContext>();
 optionBuilder.UseSqlServer(builder.Configuration.GetConnectionString("MyConnectionString"));
+
+
+
+// builder.Services.AddHostedService<RabbitMQAuthConsumer>();
+// builder.Services.AddHostedService<RabbitMQCartConsumer>();
+// builder.Services.AddHostedService<RabbitMQOrderConsumer>();
 builder.Services.AddSingleton(new EmailService(optionBuilder.Options));
 
 builder.Services.AddSingleton<IAzureServiceBusConsumer, AzureServiceBusConsumer>();
